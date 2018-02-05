@@ -1,8 +1,3 @@
----
-title: Main Page
-permalink: /Main_Page/
----
-
 <div id="mf-home">
 **Welcome to the Werewolves wiki!**
 
