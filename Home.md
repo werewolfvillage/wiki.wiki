@@ -1,4 +1,4 @@
-# Welcome to the Werewolves wiki!
+# Welcome to the Werewolf Village wiki!
 
 Since starting in July 2014, we're now using this as a place to post village designs and other resources for hosting good Werewolves games.
 
