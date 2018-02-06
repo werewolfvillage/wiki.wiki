@@ -1,7 +1,4 @@
-<div id="mf-home">
-**Welcome to the Werewolves wiki!**
-
-[framed|right|Chris in front of a full moon](/File:Moon_Behind_Werewolf.jpg "wikilink") __NOTOC__
+# Welcome to the Werewolves wiki!
 
 Since starting in July 2014, we're now using this as a place to post village designs and other resources for hosting good Werewolves games.
 
