@@ -1,8 +1,3 @@
----
-title: Aaron's Recommended Moderator Guidelines
-permalink: /Aaron's_Recommended_Moderator_Guidelines/
----
-
 **The job of the moderator is to make sure everyone has fun. To that end I wanted to share the guidelines I use that have given me the best results.**
 
 Day Rules
